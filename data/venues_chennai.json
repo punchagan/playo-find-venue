@@ -5895,22 +5895,6 @@
     "info": "\n    <h3>Playchamps Badminton Arena</h3>\n    <strong>Ratings:</strong> 5 [1]<br/>\n    <strong>Sports:</strong> Badminton<br/>\n    <strong>Phone:</strong> 6385591888<br/>\n    <a href=\"http://go.playo.app/PLAYOO/FHwP9\" target=\"_blank\">http://go.playo.app/PLAYOO/FHwP9</a><br/>\n    "
   },
   {
-    "avgRating": 0,
-    "name": "Playmaxx Arena Multi Sports Club",
-    "ratingCount": 0,
-    "fullLink": "https://playo.co/venue?venueId=156a3f87-6502-4027-964f-61cd700b97e5",
-    "deferLink": "http://go.playo.app/PLAYOO/3qMeJ",
-    "lat": 13.08751072472805,
-    "lng": 80.26705839292703,
-    "rating": 0,
-    "icon": "https://maps.google.com/mapfiles/kml/paddle/red-square-lv.png",
-    "filter_by": [
-      "Badminton",
-      "Pickleball"
-    ],
-    "info": "\n    <h3>Playmaxx Arena Multi Sports Club</h3>\n    <strong>Ratings:</strong> 0 [0]<br/>\n    <strong>Sports:</strong> Badminton, Pickleball<br/>\n    <strong>Phone:</strong> 8925068013<br/>\n    <a href=\"http://go.playo.app/PLAYOO/3qMeJ\" target=\"_blank\">http://go.playo.app/PLAYOO/3qMeJ</a><br/>\n    "
-  },
-  {
     "avgRating": 4.2,
     "name": "Playspot Multisports Arena",
     "ratingCount": 5,
@@ -8269,6 +8253,22 @@
       "Badminton"
     ],
     "info": "\n    <h3>Tejesh Sports Academy</h3>\n    <strong>Ratings:</strong> 2.75 [8]<br/>\n    <strong>Sports:</strong> Badminton<br/>\n    <strong>Phone:</strong> 9962077572<br/>\n    <a href=\"http://go.playo.app/PLAYOO/iurKx\" target=\"_blank\">http://go.playo.app/PLAYOO/iurKx</a><br/>\n    "
+  },
+  {
+    "avgRating": 5,
+    "name": "Tejo Arena Turf",
+    "ratingCount": 2,
+    "fullLink": "https://playo.co/venue?venueId=b4c4f93a-4356-41ff-bc5a-1efe434b2b09",
+    "deferLink": "http://go.playo.app/PLAYOO/7HsUA",
+    "lat": 13.168372453033635,
+    "lng": 80.08787182243199,
+    "rating": 5,
+    "icon": "https://maps.google.com/mapfiles/kml/paddle/5-lv.png",
+    "filter_by": [
+      "Box Cricket",
+      "Football"
+    ],
+    "info": "\n    <h3>Tejo Arena Turf</h3>\n    <strong>Ratings:</strong> 5 [2]<br/>\n    <strong>Sports:</strong> Box Cricket, Football<br/>\n    <strong>Phone:</strong> 9445371563<br/>\n    <a href=\"http://go.playo.app/PLAYOO/7HsUA\" target=\"_blank\">http://go.playo.app/PLAYOO/7HsUA</a><br/>\n    "
   },
   {
     "avgRating": 4,
