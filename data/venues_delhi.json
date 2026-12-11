@@ -475,10 +475,11 @@
     "filter_by": [
       "Badminton",
       "Box Cricket",
+      "Cricket Nets",
       "Padel",
       "Pickleball"
     ],
-    "info": "\n    <h3>Arena 44</h3>\n    <strong>Ratings:</strong> 3.71 [7]<br/>\n    <strong>Sports:</strong> Badminton, Box Cricket, Padel, Pickleball<br/>\n    <strong>Phone:</strong> 8448387914<br/>\n    <a href=\"http://go.playo.app/PLAYOO/xSBW6\" target=\"_blank\">http://go.playo.app/PLAYOO/xSBW6</a><br/>\n    "
+    "info": "\n    <h3>Arena 44</h3>\n    <strong>Ratings:</strong> 3.71 [7]<br/>\n    <strong>Sports:</strong> Badminton, Box Cricket, Cricket Nets, Padel, Pickleball<br/>\n    <strong>Phone:</strong> 8448387914<br/>\n    <a href=\"http://go.playo.app/PLAYOO/xSBW6\" target=\"_blank\">http://go.playo.app/PLAYOO/xSBW6</a><br/>\n    "
   },
   {
     "avgRating": 5,
@@ -10511,6 +10512,21 @@
       "Table Tennis"
     ],
     "info": "\n    <h3>Trident Table Tennis Academy</h3>\n    <strong>Ratings:</strong> 5 [1]<br/>\n    <strong>Sports:</strong> Table Tennis<br/>\n    <strong>Phone:</strong> 7988538106<br/>\n    <a href=\"http://go.playo.app/PLAYOO/KAyDi\" target=\"_blank\">http://go.playo.app/PLAYOO/KAyDi</a><br/>\n    "
+  },
+  {
+    "avgRating": 0,
+    "name": "Triggerline Shooting Range",
+    "ratingCount": 0,
+    "fullLink": "https://playo.co/venue?venueId=11aa7457-20ee-48ae-8c7b-ee3702921366",
+    "deferLink": "http://go.playo.app/PLAYOO/u6a93",
+    "lat": 28.640574829973943,
+    "lng": 77.07478099404183,
+    "rating": 0,
+    "icon": "https://maps.google.com/mapfiles/kml/paddle/red-square-lv.png",
+    "filter_by": [
+      "Shooting"
+    ],
+    "info": "\n    <h3>Triggerline Shooting Range</h3>\n    <strong>Ratings:</strong> 0 [0]<br/>\n    <strong>Sports:</strong> Shooting<br/>\n    <strong>Phone:</strong> 9278727872<br/>\n    <a href=\"http://go.playo.app/PLAYOO/u6a93\" target=\"_blank\">http://go.playo.app/PLAYOO/u6a93</a><br/>\n    "
   },
   {
     "avgRating": 0,
