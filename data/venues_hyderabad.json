@@ -949,7 +949,7 @@
   {
     "avgRating": 4.43,
     "name": "Adira Badminton Academy",
-    "ratingCount": 80,
+    "ratingCount": 81,
     "fullLink": "https://playo.co/venue?venueId=5b819d18-ac59-4284-81dd-f951607c654f",
     "deferLink": "http://go.playo.app/PLAYOO/t10OE",
     "lat": 17.403211216555775,
@@ -959,7 +959,7 @@
     "filter_by": [
       "Badminton"
     ],
-    "info": "\n    <h3>Adira Badminton Academy</h3>\n    <strong>Ratings:</strong> 4.43 [80]<br/>\n    <strong>Sports:</strong> Badminton<br/>\n    <strong>Phone:</strong> 9441663777<br/>\n    <a href=\"http://go.playo.app/PLAYOO/t10OE\" target=\"_blank\">http://go.playo.app/PLAYOO/t10OE</a><br/>\n    "
+    "info": "\n    <h3>Adira Badminton Academy</h3>\n    <strong>Ratings:</strong> 4.43 [81]<br/>\n    <strong>Sports:</strong> Badminton<br/>\n    <strong>Phone:</strong> 9441663777<br/>\n    <a href=\"http://go.playo.app/PLAYOO/t10OE\" target=\"_blank\">http://go.playo.app/PLAYOO/t10OE</a><br/>\n    "
   },
   {
     "avgRating": 5,
@@ -1234,9 +1234,9 @@
     "info": "\n    <h3>Archminton Sports</h3>\n    <strong>Ratings:</strong> 3.52 [264]<br/>\n    <strong>Sports:</strong> Badminton, Pickleball<br/>\n    <strong>Phone:</strong> 8008871828<br/>\n    <a href=\"http://go.playo.app/PLAYOO/qNKk7\" target=\"_blank\">http://go.playo.app/PLAYOO/qNKk7</a><br/>\n    "
   },
   {
-    "avgRating": 3.77,
+    "avgRating": 3.83,
     "name": "Archminton Sports Drive In",
-    "ratingCount": 22,
+    "ratingCount": 23,
     "fullLink": "https://playo.co/venue?venueId=7920a7f7-24c6-462e-8efd-4ac02f8271f0",
     "deferLink": "http://go.playo.app/PLAYOO/is3Gr",
     "lat": 17.494162138955254,
@@ -1248,7 +1248,7 @@
       "Bowling Machine",
       "Box Cricket"
     ],
-    "info": "\n    <h3>Archminton Sports Drive In</h3>\n    <strong>Ratings:</strong> 3.77 [22]<br/>\n    <strong>Sports:</strong> Badminton, Bowling Machine, Box Cricket<br/>\n    <strong>Phone:</strong> 8341258899<br/>\n    <a href=\"http://go.playo.app/PLAYOO/is3Gr\" target=\"_blank\">http://go.playo.app/PLAYOO/is3Gr</a><br/>\n    "
+    "info": "\n    <h3>Archminton Sports Drive In</h3>\n    <strong>Ratings:</strong> 3.83 [23]<br/>\n    <strong>Sports:</strong> Badminton, Bowling Machine, Box Cricket<br/>\n    <strong>Phone:</strong> 8341258899<br/>\n    <a href=\"http://go.playo.app/PLAYOO/is3Gr\" target=\"_blank\">http://go.playo.app/PLAYOO/is3Gr</a><br/>\n    "
   },
   {
     "avgRating": 5,
@@ -1695,6 +1695,21 @@
       "Cricket"
     ],
     "info": "\n    <h3>Ballebaaz Maidaan</h3>\n    <strong>Ratings:</strong> 0 [0]<br/>\n    <strong>Sports:</strong> Cricket<br/>\n    <strong>Phone:</strong> 9849623648<br/>\n    <a href=\"http://go.playo.app/PLAYOO/AK1-K\" target=\"_blank\">http://go.playo.app/PLAYOO/AK1-K</a><br/>\n    "
+  },
+  {
+    "avgRating": 5,
+    "name": "Barish Rooftop Bar & Kitchen",
+    "ratingCount": 1,
+    "fullLink": "https://playo.co/venue?venueId=9482d66e-40a0-4105-9993-5af96f8a7e31",
+    "deferLink": "http://go.playo.app/PLAYOO/P1R7n",
+    "lat": 17.359319326208407,
+    "lng": 78.54506039553746,
+    "rating": 5,
+    "icon": "https://maps.google.com/mapfiles/kml/paddle/5-lv.png",
+    "filter_by": [
+      "Snooker"
+    ],
+    "info": "\n    <h3>Barish Rooftop Bar & Kitchen</h3>\n    <strong>Ratings:</strong> 5 [1]<br/>\n    <strong>Sports:</strong> Snooker<br/>\n    <strong>Phone:</strong> 9704713516<br/>\n    <a href=\"http://go.playo.app/PLAYOO/P1R7n\" target=\"_blank\">http://go.playo.app/PLAYOO/P1R7n</a><br/>\n    "
   },
   {
     "avgRating": 5,
@@ -2342,15 +2357,15 @@
     "info": "\n    <h3>CYR Badminton Academy</h3>\n    <strong>Ratings:</strong> 3.5 [111]<br/>\n    <strong>Sports:</strong> Badminton<br/>\n    <strong>Phone:</strong> 9000990799<br/>\n    <a href=\"http://go.playo.app/PLAYOO/uCj6L\" target=\"_blank\">http://go.playo.app/PLAYOO/uCj6L</a><br/>\n    "
   },
   {
-    "avgRating": 5,
+    "avgRating": 4,
     "name": "Cafe Game Theory",
-    "ratingCount": 3,
+    "ratingCount": 4,
     "fullLink": "https://playo.co/venue?venueId=8e1e3a60-6961-4faf-98d7-e85d4dcba7de",
     "deferLink": "http://go.playo.app/PLAYOO/W3XSV",
     "lat": 17.533785245682843,
     "lng": 78.48156890314253,
-    "rating": 5,
-    "icon": "https://maps.google.com/mapfiles/kml/paddle/5-lv.png",
+    "rating": 4,
+    "icon": "https://maps.google.com/mapfiles/kml/paddle/4-lv.png",
     "filter_by": [
       "Carrom",
       "Chess",
@@ -2359,7 +2374,7 @@
       "Play Station",
       "eSports"
     ],
-    "info": "\n    <h3>Cafe Game Theory</h3>\n    <strong>Ratings:</strong> 5 [3]<br/>\n    <strong>Sports:</strong> Carrom, Chess, Foosball, Hall, Play Station, eSports<br/>\n    <strong>Phone:</strong> 7799420720<br/>\n    <a href=\"http://go.playo.app/PLAYOO/W3XSV\" target=\"_blank\">http://go.playo.app/PLAYOO/W3XSV</a><br/>\n    "
+    "info": "\n    <h3>Cafe Game Theory</h3>\n    <strong>Ratings:</strong> 4 [4]<br/>\n    <strong>Sports:</strong> Carrom, Chess, Foosball, Hall, Play Station, eSports<br/>\n    <strong>Phone:</strong> 7799420720<br/>\n    <a href=\"http://go.playo.app/PLAYOO/W3XSV\" target=\"_blank\">http://go.playo.app/PLAYOO/W3XSV</a><br/>\n    "
   },
   {
     "avgRating": 5,
@@ -8426,9 +8441,9 @@
     "info": "\n    <h3>Meridian School</h3>\n    <strong>Ratings:</strong> 0 [0]<br/>\n    <strong>Sports:</strong> Basketball, Pickleball<br/>\n    <strong>Phone:</strong> 9121382839<br/>\n    <a href=\"http://go.playo.app/PLAYOO/Y_qrO\" target=\"_blank\">http://go.playo.app/PLAYOO/Y_qrO</a><br/>\n    "
   },
   {
-    "avgRating": 3.96,
+    "avgRating": 3.9,
     "name": "Meridian Tightend Sports Arena - Madhapur",
-    "ratingCount": 47,
+    "ratingCount": 48,
     "fullLink": "https://playo.co/venue?venueId=a75772bf-3285-49b9-b4a5-b830c4669692",
     "deferLink": "http://go.playo.app/PLAYOO/TetXS",
     "lat": 17.454203577031446,
@@ -8441,7 +8456,7 @@
       "Football",
       "Pickleball"
     ],
-    "info": "\n    <h3>Meridian Tightend Sports Arena - Madhapur</h3>\n    <strong>Ratings:</strong> 3.96 [47]<br/>\n    <strong>Sports:</strong> Basketball, Box Cricket, Football, Pickleball<br/>\n    <strong>Phone:</strong> 7702388822<br/>\n    <a href=\"http://go.playo.app/PLAYOO/TetXS\" target=\"_blank\">http://go.playo.app/PLAYOO/TetXS</a><br/>\n    "
+    "info": "\n    <h3>Meridian Tightend Sports Arena - Madhapur</h3>\n    <strong>Ratings:</strong> 3.9 [48]<br/>\n    <strong>Sports:</strong> Basketball, Box Cricket, Football, Pickleball<br/>\n    <strong>Phone:</strong> 7702388822<br/>\n    <a href=\"http://go.playo.app/PLAYOO/TetXS\" target=\"_blank\">http://go.playo.app/PLAYOO/TetXS</a><br/>\n    "
   },
   {
     "avgRating": 5,
@@ -10675,15 +10690,15 @@
     "rating": 4,
     "deferLink": "http://go.playo.app/PLAYOO/ZlNJy",
     "fullLink": "https://playo.co/venue/?venueId=9dec4801-bc14-4cc7-aedc-b8d490e28bab",
-    "avgRating": 4.6,
-    "ratingCount": 20,
+    "avgRating": 4.62,
+    "ratingCount": 21,
     "lat": 17.520724775256,
     "lng": 78.40122297713881,
     "icon": "https://maps.google.com/mapfiles/kml/paddle/4-lv.png",
     "filter_by": [
       "Box Cricket"
     ],
-    "info": "\n    <h3>Pragathi Box Cricket & Academy</h3>\n    <strong>Ratings:</strong> 4.6 [20]<br/>\n    <strong>Sports:</strong> Box Cricket<br/>\n    <strong>Phone:</strong> 9379739080<br/>\n    <a href=\"http://go.playo.app/PLAYOO/ZlNJy\" target=\"_blank\">http://go.playo.app/PLAYOO/ZlNJy</a><br/>\n    "
+    "info": "\n    <h3>Pragathi Box Cricket & Academy</h3>\n    <strong>Ratings:</strong> 4.62 [21]<br/>\n    <strong>Sports:</strong> Box Cricket<br/>\n    <strong>Phone:</strong> 9379739080<br/>\n    <a href=\"http://go.playo.app/PLAYOO/ZlNJy\" target=\"_blank\">http://go.playo.app/PLAYOO/ZlNJy</a><br/>\n    "
   },
   {
     "avgRating": 5,
@@ -10870,7 +10885,7 @@
   {
     "avgRating": 4.78,
     "name": "Pro Badminton Nallagandla",
-    "ratingCount": 99,
+    "ratingCount": 100,
     "fullLink": "https://playo.co/venue?venueId=57084784-5360-4bf5-83c9-417bbb0c082b",
     "deferLink": "http://go.playo.app/PLAYOO/xRIlB",
     "lat": 17.467180147881674,
@@ -10880,7 +10895,7 @@
     "filter_by": [
       "Badminton"
     ],
-    "info": "\n    <h3>Pro Badminton Nallagandla</h3>\n    <strong>Ratings:</strong> 4.78 [99]<br/>\n    <strong>Sports:</strong> Badminton<br/>\n    <strong>Phone:</strong> 8106839966<br/>\n    <a href=\"http://go.playo.app/PLAYOO/xRIlB\" target=\"_blank\">http://go.playo.app/PLAYOO/xRIlB</a><br/>\n    "
+    "info": "\n    <h3>Pro Badminton Nallagandla</h3>\n    <strong>Ratings:</strong> 4.78 [100]<br/>\n    <strong>Sports:</strong> Badminton<br/>\n    <strong>Phone:</strong> 8106839966<br/>\n    <a href=\"http://go.playo.app/PLAYOO/xRIlB\" target=\"_blank\">http://go.playo.app/PLAYOO/xRIlB</a><br/>\n    "
   },
   {
     "avgRating": 5,
@@ -10898,9 +10913,9 @@
     "info": "\n    <h3>Pro Hit Batting Lanes</h3>\n    <strong>Ratings:</strong> 5 [1]<br/>\n    <strong>Sports:</strong> Bowling Machine<br/>\n    <strong>Phone:</strong> 9640041600<br/>\n    <a href=\"http://go.playo.app/PLAYOO/ypKn4\" target=\"_blank\">http://go.playo.app/PLAYOO/ypKn4</a><br/>\n    "
   },
   {
-    "avgRating": 4.48,
+    "avgRating": 4.49,
     "name": "Pro RG Battledore Academy - Golden Tulip Kondapur",
-    "ratingCount": 54,
+    "ratingCount": 55,
     "fullLink": "https://playo.co/venue?venueId=11cfcca1-219a-4f7f-b96a-3d1d7bac3ef5",
     "deferLink": "http://go.playo.app/PLAYOO/lDiB8",
     "lat": 17.47113355369271,
@@ -10912,7 +10927,7 @@
       "Massage Therapy",
       "Table Tennis"
     ],
-    "info": "\n    <h3>Pro RG Battledore Academy - Golden Tulip Kondapur</h3>\n    <strong>Ratings:</strong> 4.48 [54]<br/>\n    <strong>Sports:</strong> Badminton, Massage Therapy, Table Tennis<br/>\n    <strong>Phone:</strong> 9121589889<br/>\n    <a href=\"http://go.playo.app/PLAYOO/lDiB8\" target=\"_blank\">http://go.playo.app/PLAYOO/lDiB8</a><br/>\n    "
+    "info": "\n    <h3>Pro RG Battledore Academy - Golden Tulip Kondapur</h3>\n    <strong>Ratings:</strong> 4.49 [55]<br/>\n    <strong>Sports:</strong> Badminton, Massage Therapy, Table Tennis<br/>\n    <strong>Phone:</strong> 9121589889<br/>\n    <a href=\"http://go.playo.app/PLAYOO/lDiB8\" target=\"_blank\">http://go.playo.app/PLAYOO/lDiB8</a><br/>\n    "
   },
   {
     "avgRating": 4.82,
@@ -11115,7 +11130,7 @@
     "info": "\n    <h3>R3 Badminton Academy (Green)</h3>\n    <strong>Ratings:</strong> 4.22 [86]<br/>\n    <strong>Sports:</strong> Badminton<br/>\n    <strong>Phone:</strong> 9121409992<br/>\n    <a href=\"http://go.playo.app/PLAYOO/VCijT\" target=\"_blank\">http://go.playo.app/PLAYOO/VCijT</a><br/>\n    "
   },
   {
-    "ratingCount": 117,
+    "ratingCount": 118,
     "avgRating": 4.2,
     "name": "R3 Badminton Academy (RED) Air Cooled",
     "fullLink": "https://playo.co/venue?venueId=8477803c-ac14-4ff2-821d-ecc2f593b448",
@@ -11127,7 +11142,7 @@
     "filter_by": [
       "Badminton"
     ],
-    "info": "\n    <h3>R3 Badminton Academy (RED) Air Cooled</h3>\n    <strong>Ratings:</strong> 4.2 [117]<br/>\n    <strong>Sports:</strong> Badminton<br/>\n    <strong>Phone:</strong> 9121409992<br/>\n    <a href=\"http://go.playo.app/PLAYOO/bZRXP\" target=\"_blank\">http://go.playo.app/PLAYOO/bZRXP</a><br/>\n    "
+    "info": "\n    <h3>R3 Badminton Academy (RED) Air Cooled</h3>\n    <strong>Ratings:</strong> 4.2 [118]<br/>\n    <strong>Sports:</strong> Badminton<br/>\n    <strong>Phone:</strong> 9121409992<br/>\n    <a href=\"http://go.playo.app/PLAYOO/bZRXP\" target=\"_blank\">http://go.playo.app/PLAYOO/bZRXP</a><br/>\n    "
   },
   {
     "avgRating": 5,
@@ -13144,9 +13159,9 @@
     "info": "\n    <h3>Sarojini Cricket & Fitness Academy</h3>\n    <strong>Ratings:</strong> 4 [6]<br/>\n    <strong>Sports:</strong> Cricket<br/>\n    <strong>Phone:</strong> 8171088598<br/>\n    <a href=\"http://go.playo.app/PLAYOO/4gbNr\" target=\"_blank\">http://go.playo.app/PLAYOO/4gbNr</a><br/>\n    "
   },
   {
-    "avgRating": 3.54,
+    "avgRating": 3.47,
     "name": "Satish SunRise Badminton Academy  & Snooker Hub",
-    "ratingCount": 35,
+    "ratingCount": 36,
     "fullLink": "https://playo.co/venue?venueId=167842fc-78d4-45d5-bcd9-6be302485dac",
     "deferLink": "http://go.playo.app/PLAYOO/BsKsC",
     "lat": 17.494650790717134,
@@ -13157,7 +13172,7 @@
       "Badminton",
       "Snooker"
     ],
-    "info": "\n    <h3>Satish SunRise Badminton Academy  & Snooker Hub</h3>\n    <strong>Ratings:</strong> 3.54 [35]<br/>\n    <strong>Sports:</strong> Badminton, Snooker<br/>\n    <strong>Phone:</strong> 9649649243<br/>\n    <a href=\"http://go.playo.app/PLAYOO/BsKsC\" target=\"_blank\">http://go.playo.app/PLAYOO/BsKsC</a><br/>\n    "
+    "info": "\n    <h3>Satish SunRise Badminton Academy  & Snooker Hub</h3>\n    <strong>Ratings:</strong> 3.47 [36]<br/>\n    <strong>Sports:</strong> Badminton, Snooker<br/>\n    <strong>Phone:</strong> 9649649243<br/>\n    <a href=\"http://go.playo.app/PLAYOO/BsKsC\" target=\"_blank\">http://go.playo.app/PLAYOO/BsKsC</a><br/>\n    "
   },
   {
     "avgRating": 5,
@@ -13439,7 +13454,7 @@
   {
     "avgRating": 5,
     "name": "Shuttle Park",
-    "ratingCount": 14,
+    "ratingCount": 15,
     "fullLink": "https://playo.co/venue?venueId=1c96c9f0-8aa8-423f-bdaf-fd8aea4006ea",
     "deferLink": "http://go.playo.app/PLAYOO/fBaSj",
     "lat": 17.430615699999997,
@@ -13449,11 +13464,11 @@
     "filter_by": [
       "Badminton"
     ],
-    "info": "\n    <h3>Shuttle Park</h3>\n    <strong>Ratings:</strong> 5 [14]<br/>\n    <strong>Sports:</strong> Badminton<br/>\n    <strong>Phone:</strong> 9052782220<br/>\n    <a href=\"http://go.playo.app/PLAYOO/fBaSj\" target=\"_blank\">http://go.playo.app/PLAYOO/fBaSj</a><br/>\n    "
+    "info": "\n    <h3>Shuttle Park</h3>\n    <strong>Ratings:</strong> 5 [15]<br/>\n    <strong>Sports:</strong> Badminton<br/>\n    <strong>Phone:</strong> 9052782220<br/>\n    <a href=\"http://go.playo.app/PLAYOO/fBaSj\" target=\"_blank\">http://go.playo.app/PLAYOO/fBaSj</a><br/>\n    "
   },
   {
-    "ratingCount": 55,
-    "avgRating": 4.51,
+    "ratingCount": 56,
+    "avgRating": 4.52,
     "name": "Shuttle Space Badminton Academy",
     "fullLink": "https://playo.co/venue?venueId=55e021a3-2efc-4f63-ad70-20b12af8f063",
     "deferLink": "http://go.playo.app/PLAYOO/m6Tfp",
@@ -13464,7 +13479,7 @@
     "filter_by": [
       "Badminton"
     ],
-    "info": "\n    <h3>Shuttle Space Badminton Academy</h3>\n    <strong>Ratings:</strong> 4.51 [55]<br/>\n    <strong>Sports:</strong> Badminton<br/>\n    <strong>Phone:</strong> 9347842378<br/>\n    <a href=\"http://go.playo.app/PLAYOO/m6Tfp\" target=\"_blank\">http://go.playo.app/PLAYOO/m6Tfp</a><br/>\n    "
+    "info": "\n    <h3>Shuttle Space Badminton Academy</h3>\n    <strong>Ratings:</strong> 4.52 [56]<br/>\n    <strong>Sports:</strong> Badminton<br/>\n    <strong>Phone:</strong> 9347842378<br/>\n    <a href=\"http://go.playo.app/PLAYOO/m6Tfp\" target=\"_blank\">http://go.playo.app/PLAYOO/m6Tfp</a><br/>\n    "
   },
   {
     "avgRating": 4.14,
@@ -14177,8 +14192,8 @@
     "info": "\n    <h3>Sportify</h3>\n    <strong>Ratings:</strong> 5 [2]<br/>\n    <strong>Sports:</strong> Box Cricket, Football<br/>\n    <strong>Phone:</strong> 8106115858<br/>\n    <a href=\"http://go.playo.app/PLAYOO/_ZkNA\" target=\"_blank\">http://go.playo.app/PLAYOO/_ZkNA</a><br/>\n    "
   },
   {
-    "ratingCount": 166,
-    "avgRating": 4.32,
+    "ratingCount": 167,
+    "avgRating": 4.31,
     "name": "Sportika Badminton Arena",
     "fullLink": "https://playo.co/venue?venueId=b33d27cc-c32f-4883-b1dc-6a1822602b7d",
     "deferLink": "http://go.playo.app/PLAYOO/T7xhX",
@@ -14189,7 +14204,7 @@
     "filter_by": [
       "Badminton"
     ],
-    "info": "\n    <h3>Sportika Badminton Arena</h3>\n    <strong>Ratings:</strong> 4.32 [166]<br/>\n    <strong>Sports:</strong> Badminton<br/>\n    <strong>Phone:</strong> 9563445678<br/>\n    <a href=\"http://go.playo.app/PLAYOO/T7xhX\" target=\"_blank\">http://go.playo.app/PLAYOO/T7xhX</a><br/>\n    "
+    "info": "\n    <h3>Sportika Badminton Arena</h3>\n    <strong>Ratings:</strong> 4.31 [167]<br/>\n    <strong>Sports:</strong> Badminton<br/>\n    <strong>Phone:</strong> 9563445678<br/>\n    <a href=\"http://go.playo.app/PLAYOO/T7xhX\" target=\"_blank\">http://go.playo.app/PLAYOO/T7xhX</a><br/>\n    "
   },
   {
     "avgRating": 5,
@@ -16849,7 +16864,7 @@
   {
     "avgRating": 5,
     "name": "VSHR Tanya Box Cricket",
-    "ratingCount": 2,
+    "ratingCount": 3,
     "fullLink": "https://playo.co/venue?venueId=768f616a-52c7-4aca-9f09-477ea561501c",
     "deferLink": "http://go.playo.app/PLAYOO/Mf8Lx",
     "lat": 17.571172982702535,
@@ -16859,7 +16874,7 @@
     "filter_by": [
       "Box Cricket"
     ],
-    "info": "\n    <h3>VSHR Tanya Box Cricket</h3>\n    <strong>Ratings:</strong> 5 [2]<br/>\n    <strong>Sports:</strong> Box Cricket<br/>\n    <strong>Phone:</strong> 9916498399<br/>\n    <a href=\"http://go.playo.app/PLAYOO/Mf8Lx\" target=\"_blank\">http://go.playo.app/PLAYOO/Mf8Lx</a><br/>\n    "
+    "info": "\n    <h3>VSHR Tanya Box Cricket</h3>\n    <strong>Ratings:</strong> 5 [3]<br/>\n    <strong>Sports:</strong> Box Cricket<br/>\n    <strong>Phone:</strong> 9916498399<br/>\n    <a href=\"http://go.playo.app/PLAYOO/Mf8Lx\" target=\"_blank\">http://go.playo.app/PLAYOO/Mf8Lx</a><br/>\n    "
   },
   {
     "avgRating": 5,
@@ -17502,7 +17517,7 @@
     "info": "\n    <h3>ZA Sports Arena</h3>\n    <strong>Ratings:</strong> 5 [2]<br/>\n    <strong>Sports:</strong> Box Cricket<br/>\n    <strong>Phone:</strong> 7382607786<br/>\n    <a href=\"http://go.playo.app/PLAYOO/io39P\" target=\"_blank\">http://go.playo.app/PLAYOO/io39P</a><br/>\n    "
   },
   {
-    "avgRating": 4.88,
+    "avgRating": 4.81,
     "name": "Zenithh Sports Arena",
     "ratingCount": 16,
     "fullLink": "https://playo.co/venue?venueId=d1d60046-017c-4ed3-8400-f5c59dc3f17e",
@@ -17517,7 +17532,7 @@
       "Pickleball",
       "Volleyball"
     ],
-    "info": "\n    <h3>Zenithh Sports Arena</h3>\n    <strong>Ratings:</strong> 4.88 [16]<br/>\n    <strong>Sports:</strong> Badminton, Box Cricket, Pickleball, Volleyball<br/>\n    <strong>Phone:</strong> 9281472883<br/>\n    <a href=\"http://go.playo.app/PLAYOO/QNcEJ\" target=\"_blank\">http://go.playo.app/PLAYOO/QNcEJ</a><br/>\n    "
+    "info": "\n    <h3>Zenithh Sports Arena</h3>\n    <strong>Ratings:</strong> 4.81 [16]<br/>\n    <strong>Sports:</strong> Badminton, Box Cricket, Pickleball, Volleyball<br/>\n    <strong>Phone:</strong> 9281472883<br/>\n    <a href=\"http://go.playo.app/PLAYOO/QNcEJ\" target=\"_blank\">http://go.playo.app/PLAYOO/QNcEJ</a><br/>\n    "
   },
   {
     "avgRating": 4.93,
